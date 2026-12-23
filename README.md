@@ -35,7 +35,7 @@
 
 ### Selected work
 
-<a href="https://github.com/haku4130/vpn-monitoring"><img src="assets/card-vpn-monitoring.svg" width="50%" alt="vpn-monitoring"></a><a href="https://github.com/haku4130/vendors-platform"><img src="assets/card-vendors-platform.svg" width="50%" alt="vendors-platform"></a>
+<a href="https://github.com/haku4130/vpn-monitoring"><img src="assets/card-vpn-monitoring.svg" width="50%" alt="vpn-monitoring"></a><a href="https://github.com/haku4130/llm-support-agent"><img src="assets/card-llm-support-agent.svg" width="50%" alt="llm-support-agent"></a>
 
 <a href="https://github.com/haku4130/zanity-cabinet"><img src="assets/card-zanity-cabinet.svg" width="50%" alt="zanity-cabinet"></a><a href="https://github.com/haku4130/ml-malware-detector"><img src="assets/card-ml-malware-detector.svg" width="50%" alt="ml-malware-detector"></a>
 

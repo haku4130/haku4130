@@ -25,7 +25,7 @@ from xml.sax.saxutils import escape
 USER = 'haku4130'
 FEATURED = [
     'vpn-monitoring',
-    'vendors-platform',
+    'llm-support-agent',
     'zanity-cabinet',
     'ml-malware-detector',
     'hyperos-accessibility-guard',
