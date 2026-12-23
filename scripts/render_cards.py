@@ -24,12 +24,12 @@ from xml.sax.saxutils import escape
 
 USER = 'haku4130'
 FEATURED = [
+    'vpn-monitoring',
     'vendors-platform',
+    'zanity-cabinet',
     'ml-malware-detector',
-    'vpn-bot',
-    'devops-bot',
-    'ter-s-gallery-website',
     'hyperos-accessibility-guard',
+    'spotify-wave',
 ]
 
 # Palette shared with the banner.
