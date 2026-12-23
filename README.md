@@ -37,7 +37,7 @@
 
 <a href="https://github.com/haku4130/vpn-monitoring"><img src="assets/card-vpn-monitoring.svg" width="50%" alt="vpn-monitoring"></a><a href="https://github.com/haku4130/llm-support-agent"><img src="assets/card-llm-support-agent.svg" width="50%" alt="llm-support-agent"></a>
 
-<a href="https://github.com/haku4130/zanity-cabinet"><img src="assets/card-zanity-cabinet.svg" width="50%" alt="zanity-cabinet"></a><a href="https://github.com/haku4130/ml-malware-detector"><img src="assets/card-ml-malware-detector.svg" width="50%" alt="ml-malware-detector"></a>
+<a href="https://github.com/haku4130/zanity-cabinet"><img src="assets/card-zanity-cabinet.svg" width="50%" alt="zanity-cabinet"></a><a href="https://github.com/haku4130/zanityvpn-bot"><img src="assets/card-zanityvpn-bot.svg" width="50%" alt="zanityvpn-bot"></a>
 
 <a href="https://github.com/haku4130/hyperos-accessibility-guard"><img src="assets/card-hyperos-accessibility-guard.svg" width="50%" alt="hyperos-accessibility-guard"></a><a href="https://github.com/haku4130/spotify-wave"><img src="assets/card-spotify-wave.svg" width="50%" alt="spotify-wave"></a>
 

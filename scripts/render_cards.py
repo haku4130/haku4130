@@ -27,7 +27,7 @@ FEATURED = [
     'vpn-monitoring',
     'llm-support-agent',
     'zanity-cabinet',
-    'ml-malware-detector',
+    'zanityvpn-bot',
     'hyperos-accessibility-guard',
     'spotify-wave',
 ]
