@@ -3,10 +3,11 @@
   <img src="assets/banner-light.png" alt="Andrey Osipov — Python backend developer, Moscow" width="100%">
 </picture>
 
-- 🐍 Backend developer — FastAPI, Django, PostgreSQL, and the Docker and CI that ship them
+- 🤖 LLM agents in production: a support assistant that resolves up to 40% of user issues, and an on-call agent that diagnoses server incidents through read-only tools
+- 🐍 Python backend: FastAPI, Django, PostgreSQL, and the Docker and CI that ship them
+- 🔐 Founder of [ZanityVPN](https://zanityvpn.com): 12+ servers in 6 countries, 200+ active users
 - 🏗 Building [VendorFind](https://vendorfind.ru), a marketplace matching companies with IT contractors
-- 🔐 Founder of [ZanityVPN](https://cabinet.zanity.net)
-- 🤝 Contributing to the [Remnawave](https://github.com/BEDOLAGA-DEV) ecosystem
+- 🤝 Contributor to [Bedolaga](https://github.com/BEDOLAGA-DEV): my error log and email retry queue shipped in v4.3.0
 - 📄 CV and portfolio at [aosipov.dev](https://aosipov.dev)
 
 ### Stack
@@ -29,6 +30,7 @@
 ![Nuxt](https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logoColor=white&logo=nuxt)
 ![Vue](https://img.shields.io/badge/Vue-4FC08D?style=flat-square&logoColor=white&logo=vuedotjs)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logoColor=white&logo=typescript)
+![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square&logoColor=white&logo=claude)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square&logoColor=white&logo=claude)
 
 ### Selected work
