@@ -12,7 +12,7 @@ one it was designed in rather than whatever the reader's machine substitutes.
 from pathlib import Path
 
 NAME = 'Andrey Osipov'
-ROLE = 'PYTHON BACKEND DEVELOPER'
+ROLE = 'AI ENGINEER &amp; PYTHON BACKEND'
 META = 'Belgrade &#183; aosipov.dev'
 
 THEMES = {
@@ -24,7 +24,7 @@ THEMES = {
 
 # The line of nodes ending in an arrowhead at the role is the point of the
 # banner: a request crossing a few hops and arriving at him.
-TEMPLATE = '''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="208" viewBox="0 0 1000 208" role="img" aria-label="{name_text} — Python backend developer">
+TEMPLATE = '''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="208" viewBox="0 0 1000 208" role="img" aria-label="{name_text} — AI Engineer &amp; Python backend developer">
   <rect width="1000" height="208" fill="{bg}"/>
 
   <text x="64" y="104" font-family="Avenir Next, Avenir, Helvetica Neue, sans-serif"

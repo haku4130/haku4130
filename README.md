@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
-  <img src="assets/banner-light.png" alt="Andrey Osipov — Python backend developer, Moscow" width="100%">
+  <img src="assets/banner-light.png" alt="Andrey Osipov — AI Engineer &amp; Python backend developer, Belgrade" width="100%">
 </picture>
 
 - 🤖 LLM agents in production: a support assistant that resolves up to 40% of user issues, and an on-call agent that diagnoses server incidents through read-only tools

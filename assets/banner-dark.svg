@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="208" viewBox="0 0 1000 208" role="img" aria-label="Andrey Osipov — Python backend developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="208" viewBox="0 0 1000 208" role="img" aria-label="Andrey Osipov — AI Engineer &amp; Python backend developer">
   <rect width="1000" height="208" fill="#12222B"/>
 
   <text x="64" y="104" font-family="Avenir Next, Avenir, Helvetica Neue, sans-serif"
@@ -11,7 +11,7 @@
   <path d="M206 146 L219 152 L206 158 Z" fill="#E4A33A"/>
 
   <text x="237" y="158" font-family="Menlo, DejaVu Sans Mono, monospace"
-        font-size="18" letter-spacing="3.2" fill="#8FB3AC">PYTHON BACKEND DEVELOPER</text>
+        font-size="18" letter-spacing="3.2" fill="#8FB3AC">AI ENGINEER &amp; PYTHON BACKEND</text>
 
   <text x="936" y="158" text-anchor="end" font-family="Menlo, DejaVu Sans Mono, monospace"
         font-size="14" letter-spacing="1.4" fill="#8FB3AC">Belgrade &#183; aosipov.dev</text>
