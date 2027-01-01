@@ -6,7 +6,7 @@
 - 🤖 LLM agents in production: a support assistant that resolves up to 40% of user issues, and an on-call agent that diagnoses server incidents through read-only tools
 - 🐍 Python backend: FastAPI, Django, PostgreSQL, and the Docker and CI that ship them
 - 🔐 Founder of [ZanityVPN](https://zanityvpn.com): 12+ servers in 6 countries, 200+ active users
-- 🏗 Building [VendorFind](https://vendorfind.ru), a marketplace matching companies with IT contractors
+- 🏗 Built [VendorFind](https://github.com/haku4130/vendors-platform), a marketplace matching companies with IT contractors
 - 🤝 Contributor to [Bedolaga](https://github.com/BEDOLAGA-DEV): my error log and email retry queue shipped in v4.3.0
 - 📄 CV and portfolio at [aosipov.dev](https://aosipov.dev)
 
